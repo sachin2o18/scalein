@@ -4,10 +4,10 @@
   "banknifty": 30,
   "finnifty": 60,
   "midcap": 120,
-  "sensex": 20,
+  "sensex": 25,
   "bankex": 30
  },
- "changed": "2026-11-07",
- "checked": "2026-12-28",
+ "changed": "2027-01-01",
+ "checked": "2027-01-01",
  "source": "dhan+nse"
 }
